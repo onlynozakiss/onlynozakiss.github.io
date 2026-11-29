@@ -3,7 +3,9 @@
 -------------------- */
 
 :root {
-  --theme-color: #00a0a0;
+  --theme-color: #e8a2b8;
+  --light-pink: #fff5f8;
+  --border-color: #f5dce5;
 }
 
 * {
@@ -18,7 +20,8 @@ html, body {
 body {
   margin: 0;
   padding: 30px;
-  color: #333;
+  color: #6b4b57;
+  background-color: #fff8fb;
 }
 
 /* --------------------
@@ -35,8 +38,13 @@ h1, h2, h3 {
 -------------------- */
 
 a {
-  color: var(--theme-color);
+  color: #d982a5;
   text-decoration: none;
+}
+
+a:hover {
+  color: #c45f88;
+  text-decoration: underline;
 }
 
 /* --------------------
@@ -46,8 +54,9 @@ a {
 ul {
   list-style: none;
 }
+
 li:before {
-  content: "★";
+  content: "♥";
   color: var(--theme-color);
 }
 
@@ -58,20 +67,24 @@ li:before {
 table {
   border-spacing: 0;
   border-collapse: collapse;
-  border: solid 1px #f0f0f0;
+  border: solid 1px var(--border-color);
   min-width: 70%;
 }
+
 tr {
   background-color: #fff;
 }
+
 tr:nth-child(2n) {
-  background-color: #f9f9f9;
+  background-color: var(--light-pink);
 }
+
 th {
   background: var(--theme-color);
   color: #fff;
 }
+
 th, td {
-  border: solid 1px #f0f0f0;
+  border: solid 1px var(--border-color);
   padding: 0.5rem;
 }
